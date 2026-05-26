@@ -22,3 +22,7 @@ app.use('/emp', empRoute)
 app.listen(port, ()=>{
     console.log(`server running on htpp:localhost:${port}`)
 })
+
+
+
+
